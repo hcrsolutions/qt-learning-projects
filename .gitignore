@@ -1,0 +1,16 @@
+# Qt / Visual Studio / Build files
+.vs/
+build-*/
+*.user
+*.o
+*.obj
+*.exe
+*.dll
+*.pro.user
+
+# Qt Creator
+*.autosave
+
+# OS
+Thumbs.db
+.DS_Store

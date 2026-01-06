@@ -1,0 +1,7 @@
+﻿   Qt/MSBuild: 3.4.1.0
+   Qt: 6.8.3
+  helloworld.cpp
+  main.cpp
+  qrc_helloworld.cpp
+  moc_helloworld.cpp
+  helloworld.vcxproj -> C:\Users\Abhijeet\OneDrive\Desktop\qt-learning-projects\helloworld\x64\Debug\helloworld.exe

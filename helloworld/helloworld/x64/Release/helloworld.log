@@ -1,0 +1,11 @@
+﻿   Qt/MSBuild: 3.4.1.0
+   Qt: 6.8.3
+  helloworld.cpp
+  main.cpp
+  qrc_helloworld.cpp
+  moc_helloworld.cpp
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 67 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  helloworld.vcxproj -> C:\Users\Abhijeet\OneDrive\Desktop\qt-learning-projects\helloworld\x64\Release\helloworld.exe
